@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Leads Tracker Extension</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-gray-600 min-h-screen flex items-center justify-center p-4">
+    <div
+      class="bg-white shadow-md rounded-2xl w-full max-w-md p-6 flex flex-col space-y-4"
+    >
+      <h1 class="text-2xl font-bold text-center text-lime-700">
+        Chrome Extension
+      </h1>
+
+      <!-- Input -->
+      <input
+        type="text"
+        id="input-el"
+        class="border border-green-600 w-full p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500"
+        placeholder="Enter a URL or note..."
+      />
+
+      <!-- Buttons -->
+      <div class="flex flex-wrap gap-3 justify-center">
+        <button
+          id="input-btn"
+          class="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-4 py-2 rounded-md transition"
+        >
+          Save Input
+        </button>
+
+        <button
+          id="tab-btn"
+          class="bg-green-600 hover:bg-green-700 text-white font-semibold px-4 py-2 rounded-md transition"
+        >
+          Save Tab
+        </button>
+
+        <button
+          id="delete-btn"
+          class="bg-red-600 hover:bg-red-700 text-white font-semibold px-4 py-2 rounded-md transition"
+        >
+          Delete All
+        </button>
+      </div>
+
+      <!-- Leads List -->
+      <div class="border-t pt-3">
+        <ul
+          id="ul-el"
+          class="space-y-2 text-gray-800 text-sm list-disc pl-6"
+        ></ul>
+      </div>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
